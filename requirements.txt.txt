@@ -1,0 +1,14 @@
+tensorflow==2.13.0
+keras==2.13.1
+ultralytics==8.2.33
+opencv-python
+numpy==1.24.3
+matplotlib
+pillow
+scikit-learn
+typing_extensions==4.7.1
+grad-cam
+ipykernel
+torch==2.1.0
+torchvision==0.16.1
+torchaudio==2.1.0
